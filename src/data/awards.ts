@@ -148,6 +148,38 @@ export const awards: AwardEntry[] = [
     relatedPublicationId: 'wi2-2025-kernel-smoothing',
   },
   {
+    date: '2022-12-06',
+    name: {
+      ja: '企業賞',
+      en: 'Corporate Award',
+      zh: '企业奖',
+      ko: '기업상',
+    },
+    organization: {
+      ja: 'IDRユーザフォーラム 2022（国立情報学研究所）',
+      en: 'IDR User Forum 2022, National Institute of Informatics',
+      zh: 'IDR 用户论坛 2022（日本国立信息学研究所）',
+      ko: 'IDR 사용자 포럼 2022(일본 국립정보학연구소)',
+    },
+    work: {
+      ja: 'レビュー文と商品説明文を用いた教師なしキーフレーズ抽出',
+      en: 'Unsupervised Keyphrase Extraction Using Reviews and Product Descriptions',
+      zh: '利用评论与商品描述进行无监督关键短语抽取',
+      ko: '리뷰와 상품 설명을 활용한 비지도 핵심 구문 추출',
+    },
+    link: {
+      label: {
+        ja: '国立情報学研究所の受賞者一覧',
+        en: 'Award recipients (NII)',
+        zh: '获奖者名单（NII）',
+        ko: '수상자 명단(NII)',
+      },
+      href: 'https://www.nii.ac.jp/dsc/idr/userforum/2022.html',
+    },
+    recipients: 'ホンヘジン, 神田 悠斗, 木村 優介, 波多野 賢治',
+    relatedPresentationId: 'idr-2022-keyphrase-extraction',
+  },
+  {
     date: '2019-09',
     name: {
       ja: '企業賞 LegalForce 賞',
@@ -170,12 +202,12 @@ export const awards: AwardEntry[] = [
     recipients: '木村 優介',
   },
   {
-    date: '2017-03',
+    date: '2018-03-04',
     name: {
-      ja: '優秀賞',
-      en: 'Excellence Award',
-      zh: '优秀奖',
-      ko: '우수상',
+      ja: '平成29年度データ解析コンペティション 関西予選 優秀賞',
+      en: 'Excellence Award, 2017 Data Analysis Competition (Kansai Qualifier)',
+      zh: '2017年度数据分析竞赛关西预选赛优秀奖',
+      ko: '2017년도 데이터 분석 경진대회 간사이 예선 우수상',
     },
     organization: {
       ja: '経営科学系研究部会連合協議会',
@@ -188,6 +220,15 @@ export const awards: AwardEntry[] = [
       en: 'Predictive Model for Customer Volume in Booth-Rental Hair Salons',
       zh: '面向美发沙龙工位出租的服务人数预测模型构建',
       ko: '미용실 부스 임대를 위한 시술 인원 예측 모델 구축',
+    },
+    link: {
+      label: {
+        ja: '同志社大学 文化情報学部の表彰記録',
+        en: 'Award record (Doshisha University)',
+        zh: '同志社大学表彰记录',
+        ko: '도시샤대학 표창 기록',
+      },
+      href: 'https://www.cis.doshisha.ac.jp/research/valedictorian_2017/',
     },
     recipients: '井上 由佳, 越前谷 勇典, 木村 優介, 窪田 茜, 山田 祐也',
   },

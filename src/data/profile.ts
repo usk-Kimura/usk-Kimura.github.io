@@ -12,7 +12,7 @@ export const profile: Profile = {
   },
   affiliation: {
     ja: '名古屋大学 大学院情報学研究科 知能システム学専攻',
-    en: 'Graduate School of Informatics, Department of Intelligent Systems, Nagoya University',
+    en: 'Department of Intelligent Systems, Graduate School of Informatics, Nagoya University',
     zh: '名古屋大学 研究生院信息学研究科 智能系统学专业',
     ko: '나고야대학 대학원 정보학연구과 지능시스템학 전공',
   },
@@ -24,7 +24,7 @@ export const profile: Profile = {
   },
   degree: {
     ja: '博士（文化情報学）（2026年3月，同志社大学）',
-    en: 'Ph.D. in Culture and Information Science (Doshisha University, Mar. 2026)',
+    en: 'Doctor of Culture and Information Science (Doshisha University, Mar. 2026)',
     zh: '博士（文化信息学）（2026年3月，同志社大学）',
     ko: '박사(문화정보학) (2026년 3월, 도시샤대학)',
   },

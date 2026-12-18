@@ -1,14 +1,31 @@
 import type { CareerEntry, EducationEntry } from './types';
 
+const nagoyaInformatics = {
+  ja: '名古屋大学 大学院情報学研究科 知能システム学専攻',
+  en: 'Department of Intelligent Systems, Graduate School of Informatics, Nagoya University',
+  zh: '名古屋大学 研究生院信息学研究科 智能系统学专业',
+  ko: '나고야대학 대학원 정보학연구과 지능시스템학 전공',
+};
+
+const doshishaLabAssistant = {
+  organization: {
+    ja: '同志社大学 文化情報学部・文化情報学研究科事務室',
+    en: 'Office of the Faculty and Graduate School of Culture and Information Science, Doshisha University',
+    zh: '同志社大学 文化信息学部与文化信息学研究科事务室',
+    ko: '도시샤대학 문화정보학부·문화정보학연구과 사무실',
+  },
+  role: {
+    ja: '特定業務職員B（実習助手）',
+    en: 'Lab Assistant (Specialized Staff B)',
+    zh: '特定业务职员B（实习助理）',
+    ko: '특정업무직원 B(실습 조교)',
+  },
+};
+
 export const career: CareerEntry[] = [
   {
     start: '2026-11',
-    organization: {
-      ja: '名古屋大学 大学院情報学研究科 知能システム学専攻',
-      en: 'Graduate School of Informatics, Nagoya University',
-      zh: '名古屋大学 研究生院信息学研究科 智能系统学专业',
-      ko: '나고야대학 대학원 정보학연구과 지능시스템학 전공',
-    },
+    organization: nagoyaInformatics,
     role: {
       ja: '研究員（科学研究費助成事業）',
       en: 'Researcher (KAKENHI-funded)',
@@ -17,14 +34,24 @@ export const career: CareerEntry[] = [
     },
   },
   {
+    start: '2026-09',
+    organization: {
+      ja: '同志社大学 文化情報学部',
+      en: 'Faculty of Culture and Information Science, Doshisha University',
+      zh: '同志社大学 文化信息学部',
+      ko: '도시샤대학 문화정보학부',
+    },
+    role: {
+      ja: '嘱託講師（2026年度秋学期）',
+      en: 'Part-time Lecturer (Fall 2026)',
+      zh: '兼职讲师（2026年秋季学期）',
+      ko: '시간강사(2026년 가을학기)',
+    },
+  },
+  {
     start: '2026-04',
     end: '2026-10',
-    organization: {
-      ja: '名古屋大学 大学院情報学研究科 知能システム学専攻',
-      en: 'Graduate School of Informatics, Nagoya University',
-      zh: '名古屋大学 研究生院信息学研究科 智能系统学专业',
-      ko: '나고야대학 대학원 정보학연구과 지능시스템학 전공',
-    },
+    organization: nagoyaInformatics,
     role: {
       ja: '研究員（JST CREST雇用）',
       en: 'Researcher (JST CREST-funded)',
@@ -49,6 +76,11 @@ export const career: CareerEntry[] = [
     },
   },
   {
+    start: '2024-04',
+    end: '2025-03',
+    ...doshishaLabAssistant,
+  },
+  {
     start: '2023-02',
     end: '2023-03',
     organization: {
@@ -65,20 +97,9 @@ export const career: CareerEntry[] = [
     },
   },
   {
-    start: '2021-03',
+    start: '2021-04',
     end: '2023-03',
-    organization: {
-      ja: '同志社大学 文化情報学部',
-      en: 'Faculty of Culture and Information Science, Doshisha University',
-      zh: '同志社大学 文化信息学部',
-      ko: '도시샤대학 문화정보학부',
-    },
-    role: {
-      ja: '特定業務職員',
-      en: 'Specialized Staff',
-      zh: '特定业务职员',
-      ko: '특정업무직원',
-    },
+    ...doshishaLabAssistant,
   },
 ];
 
@@ -94,9 +115,9 @@ export const education: EducationEntry[] = [
     },
     program: {
       ja: '文化情報学専攻 博士課程（後期課程）',
-      en: 'Ph.D. Program, Culture and Information Science',
-      zh: '文化信息学专业 博士课程（后期课程）',
-      ko: '문화정보학 전공 박사과정(후기과정)',
+      en: 'Doctoral Program in Culture and Information Science',
+      zh: '文化信息学专业 博士课程',
+      ko: '문화정보학 전공 박사과정',
     },
   },
   {
@@ -110,9 +131,9 @@ export const education: EducationEntry[] = [
     },
     program: {
       ja: '文化情報学専攻 博士課程（前期課程）',
-      en: 'M.S. Program, Culture and Information Science',
-      zh: '文化信息学专业 博士课程（前期课程）',
-      ko: '문화정보학 전공 박사과정(전기과정)',
+      en: 'Master’s Program in Culture and Information Science',
+      zh: '文化信息学专业 硕士课程',
+      ko: '문화정보학 전공 석사과정',
     },
   },
   {
@@ -126,7 +147,7 @@ export const education: EducationEntry[] = [
     },
     program: {
       ja: '文化情報学科',
-      en: 'B.A., Culture and Information Science',
+      en: 'Bachelor of Culture and Information Science',
       zh: '文化信息学科',
       ko: '문화정보학과',
     },

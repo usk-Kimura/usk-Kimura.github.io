@@ -52,6 +52,28 @@ export const presentations: Presentation[] = [
     recordUrl: 'https://www.milcis.doshisha.ac.jp/portfolio/dbws-2025/',
   },
   {
+    id: 'idr-2022-keyphrase-extraction',
+    date: '2022-12-06',
+    kind: 'poster',
+    title: 'レビュー文と商品説明文を用いた教師なしキーフレーズ抽出',
+    titleLang: 'ja',
+    authors: 'ホンヘジン, 神田 悠斗, 木村 優介, 波多野 賢治',
+    event: {
+      ja: 'IDRユーザフォーラム 2022',
+      en: 'IDR User Forum 2022',
+      zh: 'IDR 用户论坛 2022',
+      ko: 'IDR 사용자 포럼 2022',
+    },
+    venue: {
+      ja: 'オンライン開催',
+      en: 'Online',
+      zh: '线上举办',
+      ko: '온라인 개최',
+    },
+    posterUrl: 'https://www.nii.ac.jp/dsc/idr/userforum/poster/IDR-UF2022_P06.pdf',
+    programUrl: 'https://www.nii.ac.jp/dsc/idr/userforum/program_2022.html',
+  },
+  {
     id: 'dbws-2022-self-supervised-multitask',
     date: '2022-09',
     kind: 'poster',
