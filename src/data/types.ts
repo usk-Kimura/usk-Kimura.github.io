@@ -226,7 +226,8 @@ export type ServiceEntry = {
 };
 
 export type MembershipEntry = {
+  abbreviation: string;
   organization: LocalizedString;
-  start: string;
+  start?: string;
   end?: string;
 };

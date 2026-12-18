@@ -430,15 +430,16 @@ const reading = L(profile.reading, locale);
     <h2>{s.sections.memberships}</h2>
     <ol class="cv-list">
       {
-        memberships.map((m) => {
-          const parts = range(m.start, m.end);
+        memberships.map(({ abbreviation, organization, start, end }) => {
+          const parts = start && range(start, end);
           return (
             <li>
-              <span class="cv-date">
-                {parts.start} – {parts.end}
-              </span>
+              <span class="text-muted">{abbreviation}</span>
               <span>
-                <strong>{L(m.organization, locale)}</strong>
+                <strong>{L(organization, locale)}</strong>
+                {parts && (
+                  <span class="cv-date inline-block">{parts.start} – {parts.end}</span>
+                )}
               </span>
             </li>
           );
